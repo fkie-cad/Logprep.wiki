@@ -1,5 +1,3 @@
-## Coding Style and Workflow Guidelines
-
 ### Git Workflow
 * We have a main branch. We do not push to the main branch, please develop on a separate branch and open a pull request to main.
 * We create pull requests in GitHub to merge a branch into main. A maintainer must accept each request.
