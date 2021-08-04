@@ -1,0 +1,40 @@
+### Git Workflow
+* We have a main branch. We do not push to the main branch, please develop on a separate branch and open a pull request to main.
+* We create pull requests in GitHub to merge a branch into main. A maintainer must accept each request.
+* The main branch must always be in a functioning state, i.e., all tests pass successfully.
+* Each merge to main must have a merge commit, so we do not use fast-forward merges.
+* New commits must pass the unit tests.
+* Rebasing feature branches, e.g., to clean up the git history, is allowed before they are merged into main.
+
+### Commit Messages
+* We divide subject and content with a blank line.
+* The subject should not be longer than 50 characters, but 72 is the maximum limit.
+* The subject should begin with a capital letter.
+* The subject should not end with a period.
+* We write commit messages in English.
+* The subject should complete the sentence "If applied, this commit will ..." (e.g., "If applied, this commit will ‘Add some functionality‘").
+* A subject is mandatory, but content is not.
+* The content should have line breaks after 72 characters.
+* The content should describe what was done and why it was done, but not how it was done.
+
+### Tests
+* We write unit tests for our code.
+* We use pytest for tests.
+* We use pylint to check test coverage. We aim for a coverage of 100%. However, even 100% coverage does not guarantee that everything was fully tested.
+
+### Code Quality and Style
+* We adhere to PEP-8.
+* We use pylint to check the code quality. We aim for a code quality of at least 9.5 for production code.
+* Exceptions: We use a line length of max. 100 characters and reduce the min. public methods expected by pylint from two to one.
+* We explicitly suppress pylint (via flags) for code parts where we do not agree with pylint.
+* Tests require no docstrings.
+* We use Python type hints.
+
+### Documentation
+* We use Sphinx to document the code.
+* We update the documentation for every change or addition of a feature.
+* We write docstrings for production code and adhere to PEP-257 and the Numpy style.
+* We start multiline docstrings in the first line after the quotation marks instead of the second line (both options are equivalent).
+
+### Issues in GitHub
+* We create issues on demand. We assign issues only after personally agreeing on it with the assignee.
