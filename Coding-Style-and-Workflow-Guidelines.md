@@ -1,6 +1,7 @@
 ### Git Workflow
 * We have a main branch. We do not push to the main branch, please develop on a separate branch and open a pull request to main.
 * We create pull requests in GitHub to merge a branch into main. A maintainer must accept each request.
+* Branches should be named after the feature/fix that they implement. Words should be separated by hyphens. Feature branches should begin with 'dev-' and fix branches with 'fix-' (e.g. 'dev-kafka-connector').
 * The main branch must always be in a functioning state, i.e., all tests pass successfully.
 * Each merge to main must have a merge commit, so we do not use fast-forward merges.
 * New commits must pass the unit tests.
