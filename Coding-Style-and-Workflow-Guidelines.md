@@ -26,6 +26,7 @@
 ### Code Quality and Style
 * We adhere to PEP-8.
 * We use pylint to check the code quality. We aim for a code quality of at least 9.5 for production code.
+* We use `black` as formater
 * Exceptions: We use a line length of max. 100 characters and reduce the min. public methods expected by pylint from two to one.
 * We explicitly suppress pylint (via flags) for code parts where we do not agree with pylint.
 * Tests require no docstrings.
