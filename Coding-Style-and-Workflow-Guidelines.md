@@ -3,7 +3,7 @@
 * We create pull requests in GitHub to merge a branch into main. A maintainer must accept each request.
 * Branches should be named after the feature/fix that they implement. Words should be separated by hyphens. Feature branches should begin with 'dev-' and fix branches with 'fix-' (e.g. 'dev-kafka-connector').
 * The main branch must always be in a functioning state, i.e., all tests pass successfully.
-* Each merge to main must have a merge commit, so we do not use fast-forward merges.
+* We merge  pull requests with "Squasch and merge".
 * New commits must pass the unit tests.
 * Rebasing feature branches, e.g., to clean up the git history, is allowed before they are merged into main.
 
