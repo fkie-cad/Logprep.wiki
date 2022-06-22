@@ -7,6 +7,18 @@
 * New commits must pass the unit tests.
 * Rebasing feature branches, e.g., to clean up the git history, is allowed before they are merged into main.
 
+### Release Workflow
+* Before we make a new release we update the [CHANGELOG.md](https://github.com/fkie-cad/Logprep/blob/main/CHANGELOG.md). 
+There we rename the section `next release` to the version that will be released and add a new section `next release` to the 
+top of the file.
+This section is continuously updated during the development of the next release.
+* Once this update is pushed and merged we tag a new release in git, prefixed with `v`, resulting in a tag like `v2.0.1`. 
+We adhere to the [SemVer](https://semver.org/) Specifications.
+* Once the tag is pushed we create a release in Github. The release description should contain the changes documented
+in the [CHANGELOG.md](https://github.com/fkie-cad/Logprep/blob/main/CHANGELOG.md).
+* A configured Github Action then takes this published release and automatically uploads a new build to [PyPI Logprep](https://pypi.org/project/logprep/).
+
+
 ### Commit Messages
 * We divide subject and content with a blank line.
 * The subject should not be longer than 50 characters, but 72 is the maximum limit.
