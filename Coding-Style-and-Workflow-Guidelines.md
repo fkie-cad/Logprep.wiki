@@ -7,18 +7,6 @@
 * New commits must pass the unit tests.
 * Rebasing feature branches, e.g., to clean up the git history, is allowed before they are merged into main.
 
-### Release Workflow
-* Before we make a new release we update the [CHANGELOG.md](https://github.com/fkie-cad/Logprep/blob/main/CHANGELOG.md). 
-There we rename the section `next release` to the version that will be released and add a new section `next release` to the 
-top of the file.
-This section is continuously updated during the development of the next release.
-* Once this update is pushed and merged we tag a new release in git, prefixed with `v`, resulting in a tag like `v2.0.1`. 
-We adhere to the [SemVer](https://semver.org/) Specifications.
-* Once the tag is pushed we create a release in Github. The release description should contain the changes documented
-in the [CHANGELOG.md](https://github.com/fkie-cad/Logprep/blob/main/CHANGELOG.md).
-* A configured Github Action then takes this published release and automatically uploads a new build to [PyPI Logprep](https://pypi.org/project/logprep/).
-
-
 ### Commit Messages
 * We divide subject and content with a blank line.
 * The subject should not be longer than 50 characters, but 72 is the maximum limit.
@@ -29,6 +17,22 @@ in the [CHANGELOG.md](https://github.com/fkie-cad/Logprep/blob/main/CHANGELOG.md
 * A subject is mandatory, but content is not.
 * The content should have line breaks after 72 characters.
 * The content should describe what was done and why it was done, but not how it was done.
+
+### Deprecations
+* If a function or features gets deprecated a warning should be logged with `logger.warning`. The message should start with `[Deprecation]:` and end with an indication when this deprecation will expire, e.g.: `[Expires with logprep=4.0.0]`. 
+* Furthermore the corresponding code parts should be marked with a comment starting like `# DEPRECATION: <SHORT-Name> <Comment>`. This way it is later easy to find again the lines of code that have to be revised before the deprecation will be fully removed.
+* The [CHANGELOG.md](https://github.com/fkie-cad/Logprep/blob/main/CHANGELOG.md) should be updated such that the next release contains a remark that a feature will be marked as deprecated and indicating in the `Upcoming Changes` section that the deprecation will also be removed in the future. 
+
+### Release Workflow
+* Prerequisite: It was checked that communicated upcoming changes were actually done, e.g deprecations that should be removed with a major release were actually removed.
+* Before we make a new release we update the [CHANGELOG.md](https://github.com/fkie-cad/Logprep/blob/main/CHANGELOG.md). 
+There we rename the section `next release` to the version that will be released and add a new section `next release`.
+This section is continuously updated during the development of the next release.
+* Once this update is pushed and merged we tag a new release in git, prefixed with `v`, resulting in a tag like `v2.0.1`. 
+We adhere to the [SemVer](https://semver.org/) Specifications.
+* Once the tag is pushed we create a release in Github. The release description should contain the changes documented
+in the [CHANGELOG.md](https://github.com/fkie-cad/Logprep/blob/main/CHANGELOG.md).
+* A configured Github Action then takes this published release and automatically uploads a new build to [PyPI Logprep](https://pypi.org/project/logprep/).
 
 ### Tests
 * We write unit tests for our code.
@@ -49,6 +53,7 @@ in the [CHANGELOG.md](https://github.com/fkie-cad/Logprep/blob/main/CHANGELOG.md
 * We update the documentation for every change or addition of a feature.
 * We write docstrings for production code and adhere to PEP-257 and the Numpy style.
 * We start multiline docstrings in the first line after the quotation marks instead of the second line (both options are equivalent).
+* We track changes in a [CHANGELOG.md](https://github.com/fkie-cad/Logprep/blob/main/CHANGELOG.md) and communicate deprecations in it.
 
 ### Issues in GitHub
 * We create issues on demand. We assign issues only after personally agreeing on it with the assignee.
