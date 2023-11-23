@@ -287,3 +287,20 @@ output:
 
 ### third run
 
+<img width="929" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/f81b7faa-55bb-4220-8e92-1fd6f44e30f0">
+
+
+## python 3.10 validation
+
+Because the values are pretty close I did a validation with the oldest supported python version to ensure the measurement method ist valid.
+And we all know, that python 3.11 should be significantly faster than 3.10.
+
+<img width="926" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/b740017f-8033-4c2c-a632-264057d1b53d">
+
+# Conclusion
+
+1. The measurement method seems to be valid
+2. Python 3.11 is still the fastest option to run `logprep`
+3. All this could change if we use newer python features as unlocked with the upcoming release `9.0.0` where we will drop the support of python 3.9
+
+
