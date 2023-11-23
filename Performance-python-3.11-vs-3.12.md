@@ -254,6 +254,12 @@ output:
       bootstrap.servers: 127.0.0.1:9092
 ```
 
+## procedure
+
+* wait for zero line in grafana
+* start logprep in venv from commandline
+* wait for 7 minutes
+* get comparable time frame (incomming events, commit success)
 
 ## python 3.12
 
@@ -265,6 +271,9 @@ output:
 
 <img width="922" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/19e6d578-293e-4d14-b7fc-382cc6e4d9a1">
 
+### third run
+
+<img width="928" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/ecfda48a-8003-40a0-9cc1-ae6746030ccc">
 
 ## python 3.11 
 
@@ -272,4 +281,9 @@ output:
 
 <img width="927" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/48711466-1563-432d-b858-0fdaa7cab24e">
 
-### second round
+### second run
+
+<img width="931" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/1a4e0702-17c3-40f2-a7c9-829385c3a703">
+
+### third run
+
