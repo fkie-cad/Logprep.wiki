@@ -257,14 +257,19 @@ output:
 
 ## python 3.12
 
-### first round
+### first run
+
 <img width="929" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/a8ac1cb9-ec2a-4d24-9844-74b4428e58b9">
 
-### second round
+### second run
+
+<img width="922" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/19e6d578-293e-4d14-b7fc-382cc6e4d9a1">
+
 
 ## python 3.11 
 
-### first round
+### first run
+
 <img width="927" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/48711466-1563-432d-b858-0fdaa7cab24e">
 
 ### second round
