@@ -9,6 +9,7 @@
 
 ## gc thresholds 700,10,10 (python defaults) second run
 
+<img width="930" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/282580ff-4c8a-4f0c-a983-e285308eaafb">
 
 ## gc thresholds 7000,10,10
 
@@ -28,5 +29,5 @@
 
 <img width="934" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/14720337-0812-4a25-a290-54e8fb94fac1">
 
-## gc thresholds 10000,1000,1000
+## gc thresholds 10000,100,100
 
