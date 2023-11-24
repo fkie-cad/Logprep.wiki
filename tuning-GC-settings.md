@@ -13,5 +13,7 @@
 
 ## gc thresholds 14000,100,100
 
+<img width="934" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/14720337-0812-4a25-a290-54e8fb94fac1">
 
+## gc thresholds 14000,1000,1000
 
