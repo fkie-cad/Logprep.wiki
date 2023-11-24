@@ -3,6 +3,13 @@
 * python 3.11
 * same config and measurement procedure as here: https://github.com/fkie-cad/Logprep/wiki/Performance-python-3.11-vs-3.12 
 
+## gc thresholds 700,10,10 (python defaults)
+
+<img width="931" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/7344af49-3747-4a5e-914d-9acf456e5125">
+
+## gc thresholds 700,10,10 (python defaults) second run
+
+
 ## gc thresholds 7000,10,10
 
 <img width="932" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/93b7f362-b85a-483e-85b9-5ade79ad9339">
