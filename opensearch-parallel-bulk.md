@@ -12,4 +12,5 @@
 
 ## implemented parallel bulk with defaults 2nd run
 
+<img width="929" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/e9b03c04-67da-4047-9de9-d2331c86d063">
 
