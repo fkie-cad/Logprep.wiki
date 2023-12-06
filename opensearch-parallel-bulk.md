@@ -4,7 +4,7 @@
 
 ## baseline without parallel bulk 2nd run
 
-<img width="927" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/e29a6921-52e2-4d3d-a0fc-8347728eec59">
+<img width="934" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/c655c07e-4b9b-418e-b708-fca7b55cf7b2">
 
 ## implemented parallel bulk with defaults 1st run
 
