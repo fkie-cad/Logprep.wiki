@@ -16,9 +16,18 @@
 
 ## parallel bulk with tweaked opensearch message backlog size
 
-* set message_backlog_size from 10.000 to 40.000
+* set `message_backlog_size` from 10.000 to 40.000
 
 <img width="931" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/43fd383d-4910-4c20-9c6c-2a282f1c3284">
+
+* set `message_backlog_size` from 40.000 to 5000
+
+<img width="935" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/98403430-8c8e-4e6a-8c95-21dcb54285a4">
+
+* set `message_backlog_size` from 5000 to 60000
+
+<img width="929" alt="image" src="https://github.com/fkie-cad/Logprep/assets/101292599/42bbd19b-6ddf-4112-a664-8b9addba7e21">
+
 
 
 
