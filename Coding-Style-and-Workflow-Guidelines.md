@@ -5,7 +5,7 @@
 * The main branch must always be in a functioning state, i.e., all tests pass successfully.
 * We merge  pull requests with "Squasch and merge".
 * New commits must pass the unit tests.
-* Rebasing feature branches, e.g., to clean up the git history, is allowed before they are merged into main.
+* Rebasing feature branches, e.g., to clean up the git history, is strongly adviced before they are merged into main.
 
 ### Commit Messages
 * We divide subject and content with a blank line.
@@ -25,7 +25,7 @@
 
 ### Release Workflow
 * Prerequisite: It was checked that communicated upcoming changes were actually done, e.g deprecations that should be removed with a major release were actually removed.
-* Before we make a new release we update the [CHANGELOG.md](https://github.com/fkie-cad/Logprep/blob/main/CHANGELOG.md). 
+* Before we make a new release we update the [CHANGELOG.md](https://github.com/fkie-cad/Logprep/blob/main/CHANGELOG.md)
 There we rename the section `next release` to the version that will be released and add a new section `next release`.
 This section is continuously updated during the development of the next release.
 * Once this update is pushed and merged we tag a new release in git, prefixed with `v`, resulting in a tag like `v2.0.1`. 
@@ -33,6 +33,12 @@ We adhere to the [SemVer](https://semver.org/) Specifications.
 * Once the tag is pushed we create a release in Github. The release description should contain the changes documented
 in the [CHANGELOG.md](https://github.com/fkie-cad/Logprep/blob/main/CHANGELOG.md).
 * A configured Github Action then takes this published release and automatically uploads a new build to [PyPI Logprep](https://pypi.org/project/logprep/).
+
+### Helm Chart Release Workflow
+
+* To release a new helm chart we update the versions in the [Chart.yaml](https://github.com/fkie-cad/Logprep/blob/main/charts/logprep/Chart.yaml) in a feature branch.
+* Then we merge this change to the main branch. 
+* There a pipeline packages the helm chart an makes the actual helm chart release on the release page
 
 ### Tests
 * We write unit tests for our code.
